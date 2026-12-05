@@ -142,10 +142,6 @@ Retail-Sales-Data-Analysis-Excel/
 ├── README.md
 └── screenshots/
     └── dashboard.png
-```
-
-Add the dashboard screenshot to the `screenshots` folder if you want it
-displayed on this README.
 
 ## Conclusion
 
