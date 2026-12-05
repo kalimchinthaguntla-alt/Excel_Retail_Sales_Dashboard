@@ -152,9 +152,3 @@ displayed on this README.
 This project demonstrates how Microsoft Excel can be used to clean a
 retail dataset, answer business questions, calculate performance
 indicators, and communicate findings through an analytics dashboard.
-
-------------------------------------------------------------------------
-
-**Disclaimer:** This is a learning and portfolio project based on
-synthetic practice data. It is not affiliated with or representative of
-any real retailer.
